@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Background Flow Lines -->
+  <g fill="none" stroke-width="2" opacity="0.35">
+    <path d="M 40 250 Q 300 200 600 245 T 1160 220" stroke="#38bdf8">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 40 250 Q 300 200 600 245 T 1160 220; M 40 230 Q 300 265 600 220 T 1160 245; M 40 250 Q 300 200 600 245 T 1160 220"/>
+    </path>
+    <path d="M 40 50 Q 350 90 650 45 T 1160 70" stroke="#c084fc">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M 40 50 Q 350 90 650 45 T 1160 70; M 40 70 Q 350 35 650 80 T 1160 50; M 40 50 Q 350 90 650 45 T 1160 70"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating Pills (Background Layer, positioned away from center text) -->
+  <g opacity="0.75">
+    <rect x="60" y="34" width="130" height="28" rx="14" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="125" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">ATS &amp; Recruiting
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="1000" y="34" width="140" height="28" rx="14" fill="url(#cardGrad)" stroke="#818cf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1070" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#a5b4fc" text-anchor="middle">OKRs &amp; Performance
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="70" y="238" width="140" height="28" rx="14" fill="url(#cardGrad)" stroke="#c084fc" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="140" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e9d5ff" text-anchor="middle">Learning &amp; LMS
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="990" y="238" width="150" height="28" rx="14" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1065" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">Core HRIS &amp; Engage
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.2s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle Backdrop for Crisp Readability -->
+  <rect x="190" y="75" width="820" height="150" rx="16" fill="#0f172a" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-width="1.2"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#f8fafc" text-anchor="middle">
+    Awesome Talent Management &amp; HR
+  </text>
+  <text x="600" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1" text-anchor="middle">
+    Curated SaaS Platforms &amp; Open-Source HRIS, ATS, LMS &amp; People Ops Ecosystem
+  </text>
+  <rect x="460" y="196" width="280" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="width" values="200;320;200" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="500;440;500" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
