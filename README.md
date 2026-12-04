@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Talent-Management-HR/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Talent-Management-HR?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Talent-Management-HR/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Talent-Management-HR?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,7 +58,7 @@ Sorted by company size (annual revenue / valuation, descending):
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending).
+Sorted by GitHub Stars_Count (descending).
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation engine used to automate interview reminders, onboarding task sequences, work-anniversary shoutouts, and survey triggers.
